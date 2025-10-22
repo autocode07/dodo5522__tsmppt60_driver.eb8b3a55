@@ -1,0 +1,14 @@
+.DS_Store
+.python-version
+tsmppt60_driver.egg-info
+build
+cover
+dist
+docs
+htmlcov
+tags
+*.swp
+*.pyc
+*.un~
+.coverage
+.idea
