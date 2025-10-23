@@ -67,7 +67,7 @@ class ModbusRegisterTable(object):
     CHARGE_STATE = (0x0032, "Numbers", "Charge State", 1)
 
 
-class ManagementBase(object):
+class ManagementBase():
     """Class to get raw data from TS-MPPT-60. MODBUS ID is fixed to 1 as written on data sheet TSMPPT.APP_.Modbus.EN_.10.2.pdf.
 
     Keyword arguments:
