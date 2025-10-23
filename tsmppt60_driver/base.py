@@ -29,11 +29,6 @@ class Logger(object):
         handler.setFormatter(formatter)
         self.logger.addHandler(handler)
 
-        if log_file_path:
-            handler = logging.FileHandler(log_file_path, mode="a")
-            handler.setFormatter(formatter)
-            self.logger.addHandler(handler)
-
         if debug:
             self.logger.setLevel(logging.DEBUG)
         else:
