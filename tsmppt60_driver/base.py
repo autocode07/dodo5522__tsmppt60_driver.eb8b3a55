@@ -257,7 +257,10 @@ if __name__ == "__main__":
 
     class DummyResponse(object):
         """Dummy response class against requests.Response."""
-        pass
+    
+        def __init__(self):
+            self.text = ""
+            self.request = None
 
     dummy_host = 'dummy.co.jp'
 
