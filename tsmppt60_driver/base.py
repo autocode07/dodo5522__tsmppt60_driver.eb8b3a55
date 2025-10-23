@@ -203,10 +203,8 @@ class ManagementBase(object):
         if register > 1:
             raw_value = (values[0] << 16) | (values[1] & 0xffff)
         else:
-            raw_value = values[0]
             raw_value &= 0xffff
             if raw_value & 0x8000:
-                raw_value ^= 0xffff
                 raw_value = -1 * (raw_value + 1)
 
         return raw_value
